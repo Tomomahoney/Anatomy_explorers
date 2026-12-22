@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b24">
+<title>Digestive system | Anatomy 3D</title>
+<style>
+:root{color-scheme:dark;--bg:#101b24;--panel:#172630;--line:#344852;--text:#f1f3f4;--muted:#aec1ca;--accent:#f4b471;--blue:#9bd4d2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}header,main,footer{max-width:1320px;margin:auto;padding-inline:clamp(12px,3vw,30px)}header{padding-top:24px;padding-bottom:16px}.brand{font-size:.77rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--blue)}h1{margin:.1em 0;font-size:clamp(1.8rem,4vw,2.75rem);letter-spacing:-.045em;line-height:1.1}h2,h3,p{margin:0 0 .55rem}h2{font-size:1.16rem}h3{font-size:1rem}small,.muted,figcaption,footer{color:var(--muted)}small,figcaption,footer{font-size:.84rem}a{color:var(--blue)}[hidden]{display:none!important}button,select,input{font:inherit}button,select{min-height:44px;border:1px solid #4a5e68;border-radius:8px;padding:.42rem .65rem;color:var(--text);background:#223540}button,summary,select,label:has(input[type=checkbox]){cursor:pointer}button:hover{border-color:var(--blue)}button[aria-selected=true],button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#1c2329}button:disabled,input:disabled{opacity:.55;cursor:default}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}input[type=range]{width:100%;height:28px;accent-color:var(--accent);margin:0}input[type=checkbox]{accent-color:var(--accent);width:18px;height:18px;margin:0}.tabs,.row{display:flex;gap:6px;flex-wrap:wrap}.tabs{margin-bottom:12px}.tabs button{flex:1;font-size:.92rem}.layout{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:12px;align-items:start}.stack{display:grid;gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px}.stage{isolation:isolate;position:relative;overflow:hidden;height:clamp(455px,62vh,690px);border:1px solid var(--line);border-radius:14px;background:radial-gradient(ellipse at 50% 39%,#344653,#1b2a35 66%,#111d27)}#model{position:absolute;inset:0}#model canvas{display:block;touch-action:none;width:100%;height:100%}.stagehead{position:absolute;top:14px;left:15px;pointer-events:none;max-width:68%}.stagehead h2{margin:0}.view-actions{position:absolute;right:10px;top:10px}.orientation{position:absolute;left:15px;bottom:12px;pointer-events:none;font-size:.82rem;color:var(--muted)}.gesture{position:absolute;right:13px;bottom:12px;pointer-events:none;color:var(--muted);font-size:.82rem}.tag{position:absolute;left:50%;top:0;pointer-events:none;transform:translate(-50%,-110%);white-space:nowrap;padding:.32rem .6rem;border:1px solid #b78356;border-radius:7px;background:#14232ef2;color:#ffe0bd;font-size:.82rem;font-weight:700}.tag:after{content:"";position:absolute;left:50%;top:100%;width:1px;height:10px;background:#f4b471}.notice{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(86%,380px);text-align:center}.labelrow{display:flex;justify-content:space-between;gap:8px;font-size:.87rem;margin:5px 0 0}.labelrow output{color:var(--accent);font-variant-numeric:tabular-nums}.check{display:flex;align-items:center;gap:8px;min-height:36px;font-size:.9rem}.divider{border-top:1px solid var(--line);padding-top:9px;margin-top:8px}details{padding-block:3px}summary{font-size:.94rem;font-weight:650;color:var(--blue);padding:6px 0}summary+div{margin-bottom:6px}.organ-row{display:grid;grid-template-columns:31px 1fr;align-items:center;gap:4px}.organ-row>label{min-height:34px;display:grid;place-items:center}.organ-row>button{min-height:34px;text-align:left;padding:.25rem .45rem;background:transparent;border-color:transparent;font-size:.88rem}.organ-row>button[aria-pressed=true]{background:#3a3540;border-color:#a47754;color:#ffe0bd}.organ-row>button:hover{border-color:#53707e}.dot{display:inline-block;width:.68em;height:.68em;border-radius:50%;margin-right:.42em;background:var(--swatch);border:1px solid #ffffff55}.organ-list{max-height:265px;overflow:auto;scrollbar-width:thin;padding-right:4px}.below{display:grid;grid-template-columns:1fr 1fr;gap:12px}.quiz .row button{font-size:.88rem;text-align:left}.feedback{min-height:2em;margin:.62rem 0 0;color:var(--blue)}figure{margin:0}.media-frame{background:#10171c;min-height:300px;height:clamp(320px,57vh,620px);border-radius:10px;overflow:auto;display:grid;align-items:start}.media-frame img{display:block;width:100%;height:100%;max-height:100%;object-fit:contain;transform-origin:top left}.media-frame[data-zoom="true"]{display:block}.media-frame[data-zoom="true"] img{width:var(--zoom);height:auto;max-width:none;max-height:none;object-fit:initial}figcaption{margin-top:8px}.image-controls select{width:100%;margin-bottom:10px}footer{padding-block:15px 25px}footer details{border-top:1px solid var(--line)}#layers .card h3{margin-top:12px}
+@media(max-width:790px){.layout,.below{grid-template-columns:1fr}.stage{height:clamp(360px,67svh,530px)}.organ-list{max-height:none}.controls{grid-template-columns:1fr 1fr}}
+@media(max-width:500px){header{padding-top:15px}.tabs{gap:4px}.tabs button{padding:.35rem .28rem;font-size:.81rem}.stage{height:clamp(330px,58svh,450px)}.controls{grid-template-columns:1fr}.gesture,.orientation{font-size:.72rem}.view-actions button{font-size:.8rem}.media-frame{height:clamp(270px,54svh,480px)}}
+</style>
+</head>
+<body>
+<header><div class="brand">Anatomy 3D</div><h1>Digestive system</h1></header>
+<main>
+<nav class="tabs" role="tablist" aria-label="Explore the digestive system">
+<button id="tab-anatomy" role="tab" aria-selected="true" aria-controls="anatomy">3D anatomy</button>
+<button id="tab-layers" role="tab" aria-selected="false" aria-controls="layers" tabindex="-1">Gut wall</button>
+<button id="tab-histology" role="tab" aria-selected="false" aria-controls="histology" tabindex="-1">Histology</button>
+<button id="tab-imaging" role="tab" aria-selected="false" aria-controls="imaging" tabindex="-1">CT imaging</button>
+</nav>
+<div id="viewer-home">
+<div class="stage" id="stage">
+ <div id="model"></div>
+ <div class="stagehead"><h2 id="stage-title">Digestive tract</h2><small id="stage-subtitle">Anterior view · specimen-independent teaching model</small></div>
+ <div class="view-actions"><button id="reset" disabled>Reset view</button></div>
+ <div class="orientation" id="orientation">R &nbsp;·&nbsp; Anterior &nbsp;·&nbsp; L</div>
+ <div class="gesture" id="gesture">Drag to rotate · pinch or scroll to zoom</div>
+ <div id="pin" class="tag" aria-hidden="true" hidden></div>
+ <div id="notice" class="card notice" role="status">Loading the 3D viewer…</div>
+</div>
+</div>
+<section id="anatomy" role="tabpanel" aria-labelledby="tab-anatomy" class="stack">
+<div class="layout">
+<div id="anatomy-stage"></div>
+<div class="stack controls">
+<div class="card">
+<h2>Structures</h2>
+<div class="organ-list" id="organ-list"></div>
+<div class="row divider">
+<button id="isolate" aria-pressed="false" disabled>Isolate</button>
+<button id="show-all">Show all</button>
+</div>
+</div>
+<div class="card">
+<h2>Dissection</h2>
+<label class="check"><input id="context" type="checkbox" checked>Body outline</label>
+<label class="labelrow" for="explode">Explode <output id="explode-value">0%</output></label>
+<input id="explode" type="range" min="0" max="100" value="0">
+<label class="check"><input id="clip" type="checkbox">Scalpel cut</label>
+<div id="cut-controls" hidden>
+<div class="row"><button id="view-plane">Align to view</button><button id="flip-plane">Flip cut</button></div>
+<label class="labelrow" for="depth">Cut depth <output id="depth-value">44%</output></label>
+<input id="depth" type="range" min="0" max="100" value="44">
+<label class="labelrow" for="yaw">Cut rotation <output id="yaw-value">0°</output></label>
+<input id="yaw" type="range" min="-180" max="180" value="0">
+<label class="labelrow" for="tilt">Cut elevation <output id="tilt-value">0°</output></label>
+<input id="tilt" type="range" min="-90" max="90" value="0">
+</div>
+<div class="row divider"><button id="play" aria-pressed="false" disabled>Trace food route</button></div>
+</div>
+</div>
+</div>
+<div class="below">
+<div class="card"><h2 id="organ-title">Digestive tract</h2><p id="organ-text" class="muted" aria-live="polite">Select an organ to identify it. Use the checkboxes to uncover deeper structures.</p></div>
+<div class="card quiz" id="quiz-anatomy"></div>
+</div>
+</section>
+<section id="layers" class="stack" role="tabpanel" aria-labelledby="tab-layers" hidden>
+<div class="layout">
+<div id="layers-stage"></div>
+<div class="stack">
+<div class="card"><h2>Small intestine wall</h2><p class="muted">Follow the layers from the lumen to the outer surface.</p><div id="layer-options"></div><p id="layer-text" class="muted divider" aria-live="polite"></p></div>
+<div class="card quiz" id="quiz-layers"></div>
+</div>
+</div>
+</section>
+<section id="histology" class="layout" role="tabpanel" aria-labelledby="tab-histology" hidden>
+<figure class="card">
+<div id="slide-frame" class="media-frame" role="region" aria-label="Histology image, scroll to pan when magnified" tabindex="0"><img id="slide-image" alt=""></div>
+<figcaption id="slide-credit"></figcaption>
+</figure>
+<div class="stack">
+<div class="card image-controls"><h2>Microscopy</h2><label for="slide-choice">Tissue</label><select id="slide-choice"><option>Stomach</option><option>Small intestine</option><option>Colon</option></select><label class="labelrow" for="slide-zoom">Image zoom <output id="slide-value">100%</output></label><input id="slide-zoom" type="range" min="100" max="300" step="10" value="100"><p id="slide-text" class="muted divider"></p></div>
+<div class="card quiz" id="quiz-histology"></div>
+</div>
+</section>
+<section id="imaging" class="layout" role="tabpanel" aria-labelledby="tab-imaging" hidden>
+<figure class="card">
+<div id="ct-frame" class="media-frame" role="region" aria-label="CT image, scroll to pan when magnified" tabindex="0"><img id="ct-image" alt=""></div>
+<figcaption id="ct-credit"></figcaption>
+</figure>
+<div class="stack">
+<div class="card image-controls"><h2>Abdominal CT</h2><label for="ct-plane">Plane</label><select id="ct-plane"><option>Coronal</option><option>Axial</option></select><label class="labelrow" for="ct-slice">Selected section <output id="ct-index">2 / 3</output></label><input id="ct-slice" type="range" min="0" max="2" value="1"><label class="labelrow" for="ct-zoom">Image zoom <output id="ct-value">100%</output></label><input id="ct-zoom" type="range" min="100" max="300" step="10" value="100"><p id="ct-text" class="muted divider"></p><a href="https://commons.wikimedia.org/wiki/Scrollable_computed_tomography_images_of_a_normal_abdomen_and_pelvis" target="_blank" rel="noopener">Open the full CT series</a></div>
+<div class="card quiz" id="quiz-imaging"></div>
+</div>
+</section>
+</main>
+<footer><details><summary>Sources and licences</summary><p>The 3D organs and wall are original teaching models. The bright dot traces the lumen schematically. CT and microscopy are separate teaching specimens.</p><p>Teaching reference <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-introduction" target="_blank" rel="noopener">OpenStax Anatomy and Physiology 2e, Chapter 23</a>. Image credits and licences appear below each image. 3D rendering uses <a href="https://github.com/mrdoob/three.js/blob/r160/LICENSE" target="_blank" rel="noopener">Three.js r160 (MIT)</a>.</p></details></footer>
+<noscript><p>This explorer needs JavaScript. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/23-introduction">Read the digestive anatomy chapter</a>.</p></noscript>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const tabs = ['anatomy','layers','histology','imaging'];
+let current = 'anatomy';
+let engine;
+let selected = null;
+let isolated = false;
+const hidden = new Set();
+const palette = {
+ mouth:'#d78b83', pharynx:'#b97b88', oesophagus:'#bb827e', stomach:'#c77a79',
+ duodenum:'#d39c78', jejunum:'#e6a484', ileum:'#d48e83', caecum:'#a86f7d',
+ ascending:'#ae7580', transverse:'#be8793', descending:'#ad7687', sigmoid:'#a2697e',
+ rectum:'#9c6375', appendix:'#c18f98', salivary:'#d8a6ad', liver:'#945648',
+ gall:'#aeb47b', pancreas:'#ddb68b', ducts:'#b6bc87'
+};
+const data = {
+ mouth:['Oral cavity','Chewing reduces particle size. The tongue gathers the food into a bolus and moves it towards the oropharynx.'],
+ pharynx:['Pharynx','During swallowing the bolus passes through the oropharynx and laryngopharynx towards the oesophagus.'],
+ oesophagus:['Oesophagus','Peristaltic contractions propel the bolus through the thorax. The oesophagus crosses the diaphragm before joining the stomach.'],
+ stomach:['Stomach','The fundus lies above the entry of the oesophagus. The body churns food and the pylorus regulates passage into the duodenum. Mucosal rugae flatten as the stomach distends.'],
+ duodenum:['Duodenum','The first part of the small intestine loops around the pancreatic head. Bile and pancreatic juice enter its descending part, usually through the major duodenal papilla.'],
+ jejunum:['Jejunum','The middle region of the small intestine has prominent circular folds and a large absorptive surface. Its loops often occupy the upper left abdomen.'],
+ ileum:['Ileum','The distal small intestine ends at the ileocaecal junction in the right lower abdomen. The terminal ileum absorbs bile salts and vitamin B₁₂.'],
+ caecum:['Caecum','The blind pouch below the ileocaecal junction forms the first part of the large intestine.'],
+ appendix:['Appendix','The vermiform appendix arises from the caecum. Its base is relatively constant, but its tip can point in different directions.'],
+ ascending:['Ascending colon','Runs up the patient’s right side and turns at the right colic flexure near the liver.'],
+ transverse:['Transverse colon','Crosses the abdomen to the left colic flexure, usually higher than the right colic flexure.'],
+ descending:['Descending colon','Runs down the patient’s left flank towards the sigmoid colon.'],
+ sigmoid:['Sigmoid colon','A variable loop of large bowel connects the descending colon to the rectum.'],
+ rectum:['Rectum and anal canal','The rectum follows the curve of the sacrum, then joins the anal canal at the anorectal junction.'],
+ salivary:['Salivary glands','The parotid, submandibular and sublingual glands deliver saliva to the oral cavity.'],
+ liver:['Liver','Lies mainly under the right hemidiaphragm. It produces bile, which helps disperse dietary fat in the small intestine.'],
+ gall:['Gallbladder','Sits on the visceral surface of the liver. It stores and concentrates bile and empties through the cystic duct.'],
+ pancreas:['Pancreas','Most of the pancreas lies behind the stomach. Its head sits within the duodenal loop and the tail points left towards the spleen.'],
+ ducts:['Biliary tree','The hepatic and cystic ducts drain into the common bile duct, which descends towards the duodenum.']
+};
+const groups = [
+ ['Upper tract',['mouth','pharynx','oesophagus','stomach']],
+ ['Small intestine',['duodenum','jejunum','ileum']],
+ ['Large intestine',['caecum','appendix','ascending','transverse','descending','sigmoid','rectum']],
+ ['Accessory organs',['salivary','liver','gall','pancreas','ducts']]
+];
+const wallLayers = [
+ ['Mucosa','#e59c94','The mucosa faces the lumen. In the small intestine, villi project from its surface and increase the area available for absorption.'],
+ ['Submucosa','#d7b67d','Connective tissue below the mucosa carries larger blood vessels, lymphatics and the submucosal nerve plexus.'],
+ ['Circular muscle','#a76071','The inner layer of the muscularis externa has fibres arranged around the lumen. Contraction narrows the lumen.'],
+ ['Longitudinal muscle','#b47b9d','The outer layer of the muscularis externa has fibres oriented along the gut. Contraction shortens a segment.'],
+ ['Serosa','#78b4bc','The thin visceral peritoneal covering is shown on this intraperitoneal segment.']
+];
+let wallSelection = 0;
+function makeButton(label, handler) {
+ const b = document.createElement('button');
+ b.type = 'button';
+ b.textContent = label;
+ b.addEventListener('click',handler);
+ return b;
+}
+function addDot(button,color) {
+ const dot = document.createElement('span');
+ dot.className = 'dot';
+ dot.style.setProperty('--swatch',color);
+ dot.setAttribute('aria-hidden','true');
+ button.prepend(dot);
+}
+const structureButtons = new Map();
+for (const [section, keys] of groups) {
+ const details = document.createElement('details');
+ details.open = section === 'Upper tract' || section === 'Accessory organs';
+ const summary = document.createElement('summary');
+ summary.textContent = section;
+ const list = document.createElement('div');
+ details.append(summary,list);
+ for (const key of keys) {
+  const line = document.createElement('div');
+  line.className = 'organ-row';
+  const label = document.createElement('label');
+  const box = document.createElement('input');
+  box.type = 'checkbox';
+  box.checked = true;
+  box.setAttribute('aria-label','Show '+data[key][0]);
+  box.addEventListener('change', () => {
+   isolated = false;
+   if (box.checked) hidden.delete(key); else hidden.add(key);
+   refresh();
+  });
+  label.append(box);
+  const button = makeButton(data[key][0], () => pick(key));
+  addDot(button,palette[key]);
+  line.append(label,button);
+  list.append(line);
+  structureButtons.set(key,{button,box,details});
+ }
+ $('organ-list').append(details);
+}
+const layerButtons = [];
+for (const [index,[name,color]] of wallLayers.entries()) {
+ const line = document.createElement('div');
+ line.className = 'organ-row';
+ const label = document.createElement('label');
+ const box = document.createElement('input');
+ box.type = 'checkbox';
+ box.checked = true;
+ box.setAttribute('aria-label','Show '+name.toLowerCase());
+ box.addEventListener('change', () => engine?.refresh());
+ label.append(box);
+ const button = makeButton(name,() => {
+  wallSelection = index;
+  box.checked = true;
+  refresh();
+ });
+ addDot(button,color);
+ line.append(label,button);
+ $('layer-options').append(line);
+ layerButtons.push({button,box});
+}
+function pick(key) {
+ selected = key;
+ hidden.delete(key);
+ structureButtons.get(key).details.open = true;
+ refresh();
+}
+function refresh() {
+ for (const [key,{button,box}] of structureButtons) {
+  button.setAttribute('aria-pressed',String(key===selected));
+  box.checked = visible(key);
+ }
+ $('isolate').disabled = !selected;
+ $('isolate').setAttribute('aria-pressed',String(isolated));
+ $('isolate').textContent = isolated ? 'Clear isolation' : 'Isolate';
+ $('organ-title').textContent = selected ? data[selected][0] : 'Digestive tract';
+ $('organ-text').textContent = selected ? data[selected][1] : 'Select an organ to identify it. Use the checkboxes to uncover deeper structures.';
+ $('cut-controls').hidden = !$('clip').checked;
+ for (const id of ['explode','depth','yaw','tilt']) {
+  $(id+'-value').textContent = $(id).value + (id==='yaw'||id==='tilt' ? '°' : '%');
+ }
+ for (const [i,{button}] of layerButtons.entries()) button.setAttribute('aria-pressed',String(i===wallSelection));
+ $('layer-text').textContent = wallLayers[wallSelection][2];
+ engine?.refresh();
+}
+function visible(key) { return !hidden.has(key) && (!isolated || selected === key); }
+$('isolate').onclick = () => {
+ if (selected) {
+  isolated = !isolated;
+  if (isolated) hidden.delete(selected);
+  refresh();
+  engine?.reset();
+ }
+};
+$('show-all').onclick = () => {
+ isolated = false;
+ hidden.clear();
+ refresh();
+ engine?.reset();
+};
+for (const id of ['explode','depth','yaw','tilt','clip','context']) $(id).addEventListener('input',refresh);
+$('reset').onclick = () => engine?.reset();
+$('view-plane').onclick = () => engine?.alignPlane();
+$('flip-plane').onclick = () => {
+ const yaw = Number($('yaw').value);
+ $('yaw').value = yaw>0 ? yaw-180 : yaw+180;
+ $('tilt').value = -Number($('tilt').value);
+ $('depth').value = 100-Number($('depth').value);
+ refresh();
+};
+$('play').onclick = () => engine?.trace();
+
+function activate(tab) {
+ current = tab;
+ for (const name of tabs) {
+  $(name).hidden = name !== tab;
+  $('tab-'+name).setAttribute('aria-selected',String(name===tab));
+  $('tab-'+name).tabIndex = name===tab ? 0 : -1;
+ }
+ const modelTab = tab==='anatomy' || tab==='layers';
+ $('viewer-home').hidden = !modelTab;
+ if (modelTab) {
+  $(tab+'-stage').append($('viewer-home'));
+  $('stage-title').textContent = tab==='anatomy' ? 'Digestive tract' : 'Gut wall cutaway';
+  $('stage-subtitle').textContent = tab==='anatomy' ? '3D teaching model' : 'Small intestine · 3D teaching model';
+  $('orientation').hidden = tab==='layers';
+ }
+ if (tab==='histology') renderSlide();
+ if (tab==='imaging') renderCT();
+ engine?.tabChanged();
+}
+for (const tab of tabs) {
+ const button = $('tab-'+tab);
+ button.onclick = () => activate(tab);
+ button.onkeydown = event => {
+  const delta = {ArrowLeft:-1,ArrowRight:1,Home:-4,End:4}[event.key];
+  if (!delta) return;
+  event.preventDefault();
+  const i = delta === -4 ? 0 : delta === 4 ? tabs.length-1 : (tabs.indexOf(tab)+delta+tabs.length)%tabs.length;
+  activate(tabs[i]);
+  $('tab-'+tabs[i]).focus();
+ };
+}
+
+const quizzes = {
+ anatomy:[
+ ['Which structure sits within the C-shaped duodenal loop?',['Pancreatic head','Pancreatic tail','Gallbladder fundus'],0,'The head of the pancreas lies in the loop. Try isolating the pancreas, then turn the duodenum back on.'],
+ ['Where does the terminal ileum empty?',['Descending colon','Caecum','Stomach'],1,'The ileocaecal junction is on the patient’s right, where the ileum joins the caecum.'],
+ ['Where is bile produced?',['Gallbladder','Pancreas','Liver'],2,'The liver produces bile. The gallbladder stores and concentrates it.']
+ ],
+ layers:[
+ ['Which layer lies directly against the lumen?',['Serosa','Mucosa','Submucosa'],1,'The mucosa includes the epithelium that contacts the luminal contents.'],
+ ['Which muscle layer narrows the lumen when it contracts?',['Circular muscle','Longitudinal muscle','Serosa'],0,'The inner circular layer wraps around the gut.']
+ ],
+ histology:[
+ ['Which tissue has prominent finger-like villi?',['Colon','Stomach','Small intestine'],2,'Villi increase the absorptive surface of the small intestine.'],
+ ['Which tissue shows closely packed crypts without villi?',['Colon','Stomach','Small intestine'],0,'The colonic mucosa has closely spaced crypts. In cross-section they look like rings.']
+ ],
+ imaging:[
+ ['Which plane divides the body into anterior and posterior portions?',['Axial','Coronal','Sagittal'],1,'Coronal images represent front-to-back positions through the body.'],
+ ['In a standard axial CT view, which side of the image shows the patient’s right?',['Left','Right'],0,'Axial CT is conventionally viewed from the patient’s feet.']
+ ]
+};
+for (const [name,questions] of Object.entries(quizzes)) {
+ const host = $('quiz-'+name);
+ let index = 0;
+ function showQuestion() {
+  const [question,options,correct,explanation] = questions[index];
+  const heading = document.createElement('h2');
+  heading.textContent = 'Quick check';
+  const prompt = document.createElement('p');
+  prompt.textContent = question;
+  const answers = document.createElement('div');
+  answers.className = 'row';
+  const feedback = document.createElement('p');
+  feedback.className = 'feedback';
+  feedback.setAttribute('role','status');
+  const next = makeButton('Next question',() => {
+   index = (index+1)%questions.length;
+   showQuestion();
+   host.querySelector('button').focus();
+  });
+  next.hidden = true;
+  const answerButtons = options.map((option,i) => makeButton(option,() => {
+   answerButtons.forEach((answer,j) => answer.setAttribute('aria-pressed',String(j===i)));
+   feedback.textContent = i===correct ? 'Correct. '+explanation : 'Try again.';
+   next.hidden = i!==correct;
+  }));
+  answers.append(...answerButtons);
+  host.replaceChildren(heading,prompt,answers,feedback,next);
+ }
+ showQuestion();
+}
+const commons = 'https://commons.wikimedia.org/wiki/File:';
+const upload = 'https://upload.wikimedia.org/wikipedia/commons/';
+const slides = [
+ ['7/79/2415_Histology_of_StomachN.jpg','OpenStax College','3.0','Gastric pits open into glands in the mucosa. Compare the pit region with the deeper glands in the micrograph.'],
+ ['c/c1/2418_Histology_Small_IntestinesN.jpg','OpenStax College','3.0','Compare the folds of the intestinal wall with the much smaller villi on their surfaces.'],
+ ['3/3a/Microscopic_Histological_Sample_of_the_Human_Colon.jpg','Taraali4','4.0','The round profiles are transverse sections through colonic crypts. Look for the evenly spaced gland openings.']
+];
+const ctImages = [
+ [['4/4b',60],['9/95',73],['8/82',102]],
+ [['d/df',144],['7/71',191],['c/c4',284]]
+];
+function link(text,url) {
+ const a = document.createElement('a');
+ a.textContent = text;
+ a.href = url;
+ a.target = '_blank';
+ a.rel = 'noopener';
+ return a;
+}
+function setMedia(prefix,path,alt,author,licence,licenceURL) {
+ const file = path.slice(path.lastIndexOf('/')+1);
+ const sourceURL = commons+file;
+ const image = $(prefix+'-image');
+ const credit = $(prefix+'-credit');
+ credit.replaceChildren(link('Image source',sourceURL),' · '+author+' · ',link(licence,licenceURL));
+ image.onerror = () => credit.append(' · Image unavailable. Open the image source to view it.');
+ image.alt = alt;
+ if (image.getAttribute('src') !== upload+path) image.src = upload+path;
+}
+function mediaZoom(prefix,reset=false) {
+ const slider = $(prefix+'-zoom');
+ if (reset) slider.value = 100;
+ const frame = $(prefix+'-frame');
+ frame.dataset.zoom = slider.value!=='100';
+ frame.style.setProperty('--zoom',slider.value+'%');
+ $(prefix+'-value').textContent = slider.value+'%';
+ if (reset) frame.scrollTo(0,0);
+}
+function renderSlide(reset=false) {
+ const choice = $('slide-choice');
+ const [file,author,version,hint] = slides[choice.selectedIndex];
+ setMedia('slide',file,choice.value+' histology teaching image',author,'CC BY '+version,'https://creativecommons.org/licenses/by/'+version+'/');
+ $('slide-text').textContent = hint;
+ if (reset) mediaZoom('slide',true);
+}
+function renderCT(reset=false) {
+ const plane = $('ct-plane');
+ const slice = Number($('ct-slice').value);
+ const [dir,n] = ctImages[plane.selectedIndex][slice];
+ setMedia('ct',dir+'/CT_of_a_normal_abdomen_and_pelvis,_'+plane.value.toLowerCase()+'_plane_'+n+'.png',plane.value+' CT of normal abdomen and pelvis, source image '+n,'Mikael Häggström','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/');
+ $('ct-index').textContent = (slice+1)+' / 3';
+ $('ct-text').textContent = 'Patient right is on the left of the image. Compare three selected '+plane.value.toLowerCase()+' sections from the same contrast-enhanced study.';
+ if (reset) mediaZoom('ct',true);
+}
+$('slide-choice').onchange = () => renderSlide(true);
+$('ct-plane').onchange = () => { $('ct-slice').value = 1; renderCT(true); };
+$('ct-slice').oninput = () => renderCT();
+for (const prefix of ['slide','ct']) $(prefix+'-zoom').oninput = () => mediaZoom(prefix);
+
+refresh();
+activate('anatomy');
+</script>
+<script>
+function start3D(T) {
+ const stage = $('stage');
+ const mount = $('model');
+ const renderer = new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
+ renderer.setClearColor(0x101b24,0);
+ renderer.localClippingEnabled = true;
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,1.65));
+ renderer.outputColorSpace = T.SRGBColorSpace;
+ mount.append(renderer.domElement);
+ renderer.domElement.setAttribute('aria-label','Interactive 3D model. The structure list provides keyboard controls.');
+ const scene = new T.Scene();
+ const camera = new T.PerspectiveCamera(36,1,.08,110);
+ scene.add(new T.HemisphereLight(0xffeae1,0x758caa,2.04));
+ const key = new T.DirectionalLight(0xffefe5,2.24);
+ key.position.set(-4,8,10);
+ scene.add(key);
+ const rim = new T.DirectionalLight(0xa9d5fd,1.33);
+ rim.position.set(6,3,-8);
+ scene.add(rim);
+ const anatomy = new T.Group();
+ const wall = new T.Group();
+ scene.add(anatomy,wall);
+ const cut = new T.Plane();
+ const organs = {};
+ const layers = [];
+ const forPick = [];
+ const target = new T.Vector3();
+ const v = (x,y,z) => new T.Vector3(x,y,z);
+ const curve = points => new T.CatmullRomCurve3(points.map(p=>v(...p)));
+ const tau = 2*Math.PI;
+ const clamp = T.MathUtils.clamp;
+ const lerp = T.MathUtils.lerp;
+ const routes = [];
+
+ function material(color,roughness=.58) {
+  return new T.MeshStandardMaterial({color,roughness,side:T.DoubleSide});
+ }
+ function mesh(parent,geometry,mat) {
+  const object = new T.Mesh(geometry,mat);
+  parent.add(object);
+  return object;
+ }
+ for (const id of Object.keys(data)) {
+  const group = new T.Group();
+  const outer = material(palette[id]);
+  const inner = material(new T.Color(palette[id]).lerp(new T.Color('#ae5d69'),.52),.71);
+  inner.emissive.setHex(0x2b0b0d);
+  anatomy.add(group);
+  organs[id] = {group,outer,inner};
+ }
+ function addOrgan(id,geometry,inside=false) {
+  const {group,outer,inner} = organs[id];
+  const part = mesh(group,geometry,inside?inner:outer);
+  part.userData.organ = id;
+  forPick.push(part);
+  return part;
+ }
+ function surface(rows,cols,sample) {
+  const coords = [];
+  const indices = [];
+  for (let i=0;i<=rows;i++) {
+   for (let j=0;j<=cols;j++) {
+    const p = sample(i,j);
+    coords.push(p.x,p.y,p.z);
+    if (i<rows && j<cols) {
+     const a = i*(cols+1)+j;
+     const b = a+cols+1;
+     indices.push(a,b,a+1,b,b+1,a+1);
+    }
+   }
+  }
+  const geometry = new T.BufferGeometry();
+  geometry.setAttribute('position',new T.Float32BufferAttribute(coords,3));
+  geometry.setIndex(indices);
+  geometry.computeVertexNormals();
+  return geometry;
+ }
+ function profile(values,t) {
+  const index = t*(values.length-1);
+  const i = Math.min(Math.floor(index),values.length-2);
+  const f = index-i;
+  return lerp(values[i],values[i+1],f*f*(3-2*f));
+ }
+ function tube(id,path,radii,opts={}) {
+  const rows=opts.rows || 48;
+  const cols=opts.cols || 20;
+  const thickness=opts.thickness || .27;
+  const frames=path.computeFrenetFrames(rows,false);
+  const centers=Array.from({length:rows+1},(_,i)=>path.getPointAt(i/rows));
+  function ring(i,j,inner) {
+   const t=i/rows;
+   const a=j/cols*tau;
+   const r=profile(radii,t)*(opts.ripple ? opts.ripple(t,a) : 1);
+   const lumen=inner ? 1-thickness+(opts.fold ? .045*Math.sin(13*a+6*t) : 0) : 1;
+   return centers[i].clone()
+    .addScaledVector(frames.normals[i],Math.cos(a)*r*lumen*(opts.squash || 1))
+    .addScaledVector(frames.binormals[i],Math.sin(a)*r*lumen);
+  }
+  addOrgan(id,surface(rows,cols,(i,j)=>ring(i,j,false)));
+  if (opts.solid) return;
+  addOrgan(id,surface(rows,cols,(i,j)=>ring(i,cols-j,true)),true);
+  for (const end of [0,rows]) addOrgan(id,surface(1,cols,(i,j)=>ring(end,j,i===1)),true);
+ }
+ function tract(id,points,radii,opts={}) {
+  const path = curve(points);
+  tube(id,path,radii,opts);
+  routes.push({id,path,length:path.getLength()});
+ }
+ function lobe(id,center,size,shape) {
+  const geo = new T.SphereGeometry(1,38,24);
+  const p = geo.attributes.position;
+  for (let i=0;i<p.count;i++) {
+   const x=p.getX(i), y=p.getY(i), z=p.getZ(i);
+   const factor=1+.018*Math.sin(15*x+8*z)*Math.cos(16*y);
+   const point=shape ? shape(x,y,z) : [x,y,z];
+   p.setXYZ(i,center[0]+size[0]*point[0]*factor,center[1]+size[1]*point[1]*factor,center[2]+size[2]*point[2]*factor);
+  }
+  geo.computeVertexNormals();
+  return addOrgan(id,geo);
+ }
+ const mouthEnd=[0,6.61,.04];
+ const pharynxEnd=[-.04,6.04,-.23];
+ const stomachIn=[.19,2.55,-.28];
+ const stomachOut=[-.43,1.18,.55];
+ const duoEnd=[.47,.63,-.10];
+ const jejEnd=[.31,-1.99,.43];
+ const ileumEnd=[-1.69,-2.42,.12];
+ const caecStart=[-1.91,-2.79,.13];
+ const colonRight=[-2.13,.10,-.06];
+ const colonLeft=[2.14,.57,-.03];
+ const colonLower=[1.94,-2.21,-.43];
+ const sigmoidEnd=[.11,-3.22,-.83];
+ tract('mouth',[[0,6.69,.94],[0,6.67,.57],[0,6.66,.27],mouthEnd],[.32,.42,.38,.24],{rows:29,squash:.6});
+ lobe('mouth',[0,6.56,.52],[.29,.11,.44],(x,y,z)=>[x*(.9-.15*z),y+.1*z,z]);
+ tract('pharynx',[mouthEnd,[.01,6.43,-.17],pharynxEnd],[.23,.22,.15]);
+ tract('oesophagus',[pharynxEnd,[-.05,5.23,-.4],[-.09,4.42,-.49],[-.04,3.5,-.54],[.09,2.98,-.5],stomachIn],[.15,.135,.14,.14,.16,.16],{fold:true});
+ tract('stomach',[stomachIn,[.52,2.49,-.13],[.93,2.4,.10],[1.11,1.98,.27],[.94,1.48,.44],[.39,1.19,.66],[-.08,1.17,.66],stomachOut],[.16,.66,.79,.81,.64,.42,.23,.17],{rows:82,cols:36,squash:.73,fold:true,thickness:.135,ripple:(t,a)=>1+.019*Math.sin(12*a+10*t)});
+ const duopoints=[stomachOut,[-.91,1.2,.36],[-1.08,.97,.08],[-1.07,.59,-.09],[-.75,.36,-.26],[-.3,.39,-.31],[.12,.49,-.24],duoEnd];
+ tract('duodenum',duopoints,[.17,.22,.22,.21,.19,.19],{rows:64,fold:true});
+ tract('jejunum',[duoEnd,[1.07,.56,.2],[1.43,.27,.57],[.87,.13,.89],[.23,.15,.87],[-.34,.01,.74],[-.39,-.29,.71],[.15,-.45,.76],[.96,-.29,.78],[1.53,-.42,.76],[1.54,-.76,.59],[.98,-.83,.62],[.19,-.83,.69],[-.53,-.79,.59],[-1.16,-.76,.30],[-1.38,-1.06,.21],[-1.02,-1.26,.25],[-.37,-1.22,.47],[.32,-1.2,.57],[1.12,-1.22,.47],[1.43,-1.5,.40],[1.13,-1.76,.40],[.64,-1.72,.76],[.13,-1.65,.91],[-.17,-1.83,.83],jejEnd],[.2,.197,.177,.167],{rows:160,fold:true,ripple:(t,a)=>1+.035*Math.sin(86*t+2*a)});
+ tract('ileum',[jejEnd,[.95,-2.0,.27],[1.32,-2.19,.20],[1.17,-2.43,.35],[.66,-2.52,.52],[-.03,-2.48,.66],[-.71,-2.6,.65],[-.91,-2.89,.49],[-.47,-3.04,.36],[.04,-2.98,.22],[.43,-2.63,.06],[.13,-2.3,-.08],[-.54,-2.21,.02],[-1.18,-2.27,.25],ileumEnd],[.167,.165,.151,.145],{rows:136,fold:true,ripple:(t,a)=>1+.025*Math.sin(75*t+2*a)});
+ const haustra=(n)=>(t,a)=>1+.13*Math.pow(Math.sin(Math.PI*n*t),2)*(1-.21*Math.cos(3*a))-.028*Math.cos(3*a);
+ const caecPath=curve([[-1.96,-2.96,.11],caecStart,[-1.96,-2.38,.09],[-2.02,-2.06,.02]]);
+ tube('caecum',caecPath,[.038,.33,.37,.33],{ripple:haustra(3),rows:42});
+ const caecRoute=curve([ileumEnd,[-1.94,-2.39,.1],[-2.02,-2.06,.02]]);
+ routes.push({id:'caecum',path:caecRoute,length:caecRoute.getLength()});
+ tube('appendix',curve([[-2.05,-2.80,.11],[-2.03,-3.11,.11],[-1.82,-3.28,.13],[-1.66,-3.32,.06]]),[.071,.063,.047,.015],{solid:true,rows:25,cols:14});
+ tract('ascending',[[-2.02,-2.06,.02],[-2.10,-1.55,-.04],[-2.16,-.85,-.12],[-2.23,-.28,-.17],colonRight],[.33,.35,.35,.33],{rows:75,ripple:haustra(8)});
+ tract('transverse',[colonRight,[-1.74,.36,.21],[-1.03,.27,.53],[-.24,.24,.76],[.52,.23,.84],[1.26,.30,.76],[1.85,.44,.57],colonLeft],[.33,.32,.29,.28,.29],{rows:112,ripple:haustra(15)});
+ tract('descending',[colonLeft,[2.28,.21,-.26],[2.27,-.48,-.39],[2.23,-1.19,-.42],[2.14,-1.83,-.47],colonLower],[.29,.28,.26,.26],{rows:73,ripple:haustra(10)});
+ tract('sigmoid',[colonLower,[1.77,-2.56,-.29],[1.47,-2.92,-.1],[1.04,-3.03,.11],[.59,-2.78,.23],[.27,-2.64,-.02],[.23,-2.91,-.47],sigmoidEnd],[.26,.24,.23,.21],{rows:72,ripple:haustra(8)});
+ tract('rectum',[sigmoidEnd,[.035,-3.53,-.91],[0,-3.79,-.81],[0,-4.1,-.69],[0,-4.33,-.76]],[.21,.27,.24,.13,.11],{rows:39});
+ for (const side of [-1,1]) {
+  lobe('salivary',[side*.55,6.74,.09],[.21,.36,.28],(x,y,z)=>[x+side*.15*y,y,z+.22*y]);
+  lobe('salivary',[side*.37,6.27,.47],[.18,.15,.22]);
+  lobe('salivary',[side*.23,6.46,.62],[.115,.087,.21]);
+ }
+ lobe('liver',[-.92,2.12,.28],[1.77,1.04,1.05],(x,y,z)=>{
+  const rightMass=1-.29*(x+1);
+  const dome=.27-.23*x;
+  return [x+.05*z,y*rightMass+dome-.14*Math.max(0,z),z*(.86-.24*x)-.17*x];
+ });
+ lobe('gall',[-1.15,1.42,.62],[.205,.42,.22],(x,y,z)=>[x*(1-.38*y)+.47*y,y,z-.47*y]);
+ const pancrePath=curve([[-.87,.74,-.19],[-.59,.82,-.29],[-.24,.88,-.45],[.18,.91,-.47],[.57,1.01,-.52],[1.05,1.22,-.58],[1.55,1.36,-.55]]);
+ tube('pancreas',pancrePath,[.30,.33,.23,.19,.17,.062],{rows:70,cols:24,solid:true,squash:.72,ripple:(t,a)=>1+.13*Math.sin(40*t+2*a)+.048*Math.cos(8*a-21*t)});
+ const ducts=[
+  [[-1.42,1.81,.23],[-1.0,1.67,.08],[-.69,1.53,.02],[-.68,1.29,.02],[-.75,.99,.00],[-.88,.73,-.07],[-1.04,.63,-.09]],
+  [[.03,1.88,-.08],[-.34,1.7,-.06],[-.69,1.53,.02]],
+  [[-.96,1.72,.51],[-.84,1.54,.36],[-.75,1.41,.17],[-.68,1.29,.02]]
+ ];
+ for (const path of ducts) tube('ducts',curve(path),[.044,.064,.052],{rows:30,cols:12,solid:true});
+
+ const bodyPoints=[[-5.1,2.12,1.28],[-3.8,2.45,1.45],[-2.5,2.72,1.72],[-.5,2.65,1.82],[1.45,2.87,1.73],[3.05,3.0,1.64],[4.35,3.38,1.42],[5.05,3.32,1.12],[5.58,.8,.70],[6.25,.65,.66],[6.62,.79,.84],[7.19,.98,.98],[7.85,.91,.83],[8.38,.48,.48],[8.5,.02,.02]];
+ const torsoPath = curve(bodyPoints);
+ const torsoMat = new T.MeshStandardMaterial({color:0x8facbc,roughness:1,side:T.BackSide,transparent:true,opacity:.135,depthWrite:false});
+ const torso = mesh(anatomy,surface(80,48,(i,j)=>{
+  const p=torsoPath.getPoint(i/80),a=j/48*tau;
+  return v(Math.sin(a)*p.y,p.x,Math.cos(a)*p.z-.20);
+ }),torsoMat);
+ torso.renderOrder=3;
+
+ const wallBounds=[1.02,1.26,1.45,1.68,1.87,1.95];
+ const first=.86;
+ const arc=tau-1.72;
+ function wallPoint(radius,angle,z) {
+  const variation = radius<1.28 ? .04*Math.cos(18*angle+3*z) : .015*Math.sin(7*angle+2*z);
+  return v((radius+variation)*Math.sin(angle),z,(radius+variation)*Math.cos(angle));
+ }
+ for (const [i,layer] of wallLayers.entries()) {
+  const group = new T.Group();
+  wall.add(group);
+  const mat = material(layer[1],.76);
+  const lo=wallBounds[i],hi=wallBounds[i+1];
+  for (const radius of [lo,hi]) mesh(group,surface(38,70,(a,b)=>wallPoint(radius,first+arc*b/70,3.6*a/38-1.8)),mat);
+  for (const y of [-1.8,1.8]) mesh(group,surface(2,70,(a,b)=>wallPoint(lerp(lo,hi,a/2),first+arc*b/70,y)),mat);
+  for (const angle of [first,first+arc]) mesh(group,surface(28,2,(a,b)=>wallPoint(lerp(lo,hi,b/2),angle,3.6*a/28-1.8)),mat);
+  layers.push({group,mat});
+ }
+ const villusGeo=new T.CapsuleGeometry(.052,.16,3,6);
+ const villi=new T.InstancedMesh(villusGeo,layers[0].mat,22*13);
+ layers[0].group.add(villi);
+ const dummy=new T.Object3D();
+ const up=v(0,1,0);
+ for (let i=0;i<22;i++) {
+  for (let j=0;j<13;j++) {
+   const a=first+arc*(i+.55+(j%2)*.22)/22.6;
+   const y=-1.67+.274*j+.035*Math.sin(i*3+j);
+   dummy.position.copy(wallPoint(.96,a,y));
+   dummy.quaternion.setFromUnitVectors(up,v(-Math.sin(a),0,-Math.cos(a)));
+   dummy.scale.set(1,.8+.25*Math.sin(i+j*2)**2,1);
+   dummy.updateMatrix();
+   villi.setMatrixAt(i*13+j,dummy.matrix);
+  }
+ }
+ const anchors = new Map();
+ for (const [id,{group}] of Object.entries(organs)) {
+  const center = new T.Box3().setFromObject(group).getCenter(v(0,0,0));
+  let direction = v(center.x, .37*(center.y-.6),center.z);
+  if (id==='pancreas') direction = v(.4,.12,-1.2);
+  if (id==='duodenum') direction = v(-.75,-.35,-.62);
+  if (id==='jejunum') direction = v(.55,-.26,1);
+  if (id==='ileum') direction = v(-.17,-.72,.97);
+  if (id==='gall') direction = v(-.65,-.6,.7);
+  anchors.set(id,{center,direction:direction.normalize()});
+ }
+ const bolus = mesh(anatomy,new T.SphereGeometry(.10,16,12),new T.MeshBasicMaterial({color:0xffe7a9}));
+ bolus.visible=false;
+ bolus.material.clippingPlanes=[cut];
+ const routeLength=routes.reduce((sum,item)=>sum+item.length,0);
+ const raycaster=new T.Raycaster();
+ const canvas=renderer.domElement;
+ let width=1,height=1;
+ let yaw=0,pitch=.02,distance=20;
+ let running=false,travel=0,previous=0;
+ let frame=0,onscreen=true;
+ const pointerMap=new Map();
+ let moved=false,tapStart=null;
+
+ function size() {
+  const bounds=mount.getBoundingClientRect();
+  if (bounds.width<1 || bounds.height<1) return;
+  width=bounds.width;
+  height=bounds.height;
+  renderer.setSize(width,height,false);
+  camera.aspect=width/height;
+  camera.updateProjectionMatrix();
+  requestDraw();
+ }
+ const resizeWatcher=new ResizeObserver(size);
+ resizeWatcher.observe(mount);
+ if ('IntersectionObserver' in window) {
+  const inView=new IntersectionObserver(([entry])=>{
+   onscreen=entry.isIntersecting;
+   previous=0;
+   if (onscreen) requestDraw();
+  });
+  inView.observe(stage);
+ }
+ document.addEventListener('visibilitychange',()=>{
+  previous=0;
+  if (!document.hidden) requestDraw();
+ });
+ function updateCamera() {
+  camera.position.copy(target).add(v(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)).multiplyScalar(distance));
+  camera.lookAt(target);
+  camera.updateMatrixWorld();
+  const a=Math.abs(Math.atan2(Math.sin(yaw),Math.cos(yaw)))*180/Math.PI;
+  $('orientation').textContent = a<28 && Math.abs(pitch)<.45 ? 'R  ·  Anterior  ·  L' : a>152 && Math.abs(pitch)<.45 ? 'L  ·  Posterior  ·  R' : 'Oblique view';
+ }
+ function renderLabel() {
+  const pin=$('pin');
+  if (current!=='anatomy' || !selected || !visible(selected)) { pin.hidden=true; return; }
+  const point=anchors.get(selected).center.clone().add(organs[selected].group.position);
+  if ($('clip').checked && cut.distanceToPoint(point)<0) point.addScaledVector(cut.normal,-cut.distanceToPoint(point)+.03);
+  point.project(camera);
+  pin.hidden=point.z>1 || point.z< -1;
+  pin.textContent=data[selected][0];
+  pin.style.left=clamp((point.x+1)*width/2,80,Math.max(80,width-80))+'px';
+  pin.style.top=clamp((1-point.y)*height/2,78,Math.max(78,height-23))+'px';
+ }
+ function draw(now) {
+  frame=0;
+  if (!onscreen || document.hidden || (current!=='anatomy' && current!=='layers')) {previous=0; return;}
+  if (running && current==='anatomy') {
+   if (previous) travel+=Math.min((now-previous)/1000,.1)*1.8;
+   previous=now;
+   if (travel>=routeLength) {
+    stopTrace();
+   } else {
+    let d=travel;
+    for (const segment of routes) {
+     if (d<=segment.length) {
+      bolus.position.copy(segment.path.getPointAt(d/segment.length)).add(organs[segment.id].group.position);
+      bolus.visible=visible(segment.id);
+      break;
+     }
+     d-=segment.length;
+    }
+   }
+  }
+  updateCamera();
+  renderer.render(scene,camera);
+  renderLabel();
+  if (running && current==='anatomy') requestDraw();
+ }
+ function requestDraw() {
+  if (!frame && onscreen && !document.hidden) frame=requestAnimationFrame(draw);
+ }
+ function reset() {
+  const vertical=Math.tan(T.MathUtils.degToRad(camera.fov/2));
+  const aspect=Math.max(.35,camera.aspect);
+  yaw=current==='layers' ? .17 : .025;
+  pitch=current==='layers' ? .35 : .015;
+  if (current==='layers') {
+   target.set(0,0,0);
+   distance=Math.max(2.8/vertical,2.5/(vertical*aspect));
+  } else if (isolated && selected) {
+   const {group}=organs[selected];
+   const bound=new T.Box3().setFromObject(group);
+   bound.getCenter(target);
+   const extent=bound.getSize(v(0,0,0));
+   distance=Math.max(2.4,(extent.y*.66)/vertical,(extent.x*.68)/(vertical*aspect))+extent.z*.5;
+  } else {
+   target.set(0,$('context').checked ? 1.35 : 1.15,0);
+   distance=Math.max(6.95/vertical,3.45/(vertical*aspect));
+  }
+  requestDraw();
+ }
+ function alignPlane() {
+  $('yaw').value=Math.round(Math.atan2(Math.sin(yaw),Math.cos(yaw))*180/Math.PI);
+  $('tilt').value=Math.round(pitch*180/Math.PI);
+  refresh();
+ }
+ function update() {
+  anatomy.visible=current==='anatomy';
+  wall.visible=current==='layers';
+  torso.visible=$('context').checked && !isolated;
+  const explosion=Number($('explode').value)/100;
+  const clipping=$('clip').checked;
+  const az=Number($('yaw').value)*Math.PI/180, el=Number($('tilt').value)*Math.PI/180;
+  const panelNormal=v(Math.cos(el)*Math.sin(az),Math.sin(el),Math.cos(el)*Math.cos(az));
+  const bounds=new T.Box3();
+  for (const [id,{group,outer,inner}] of Object.entries(organs)) {
+   group.visible=visible(id);
+   group.position.copy(anchors.get(id).direction).multiplyScalar(explosion*2.65);
+   group.updateMatrixWorld(true);
+   if (clipping && group.visible) bounds.union(new T.Box3().setFromObject(group));
+   for (const mat of [outer,inner]) {
+    const planes=clipping?[cut]:null;
+    if (Boolean(mat.clippingPlanes)!==clipping) {mat.clippingPlanes=planes;mat.needsUpdate=true;}
+    mat.emissive.setHex(id===selected ? 0x482714 : mat===inner ? 0x2b0b0d : 0);
+   }
+  }
+  if (clipping && !bounds.isEmpty()) {
+   const pos=bounds.getCenter(v(0,0,0)).dot(panelNormal);
+   const half=bounds.getSize(v(0,0,0)).multiplyScalar(.5);
+   const span=half.x*Math.abs(panelNormal.x)+half.y*Math.abs(panelNormal.y)+half.z*Math.abs(panelNormal.z);
+   cut.set(panelNormal.clone().negate(),pos+(1-2*Number($('depth').value)/100)*span);
+  }
+  if (Boolean(bolus.material.clippingPlanes)!==clipping) {
+   bolus.material.clippingPlanes=clipping?[cut]:null;
+   bolus.material.needsUpdate=true;
+  }
+  for (const [i,{group,mat}] of layers.entries()) {
+   group.visible=layerButtons[i].box.checked;
+   mat.emissive.setHex(i===wallSelection ? 0x3b2414 : 0);
+  }
+  requestDraw();
+ }
+ function stopTrace() {
+  running=false; travel=0; previous=0; bolus.visible=false;
+  $('play').setAttribute('aria-pressed','false');
+  $('play').textContent='Trace food route';
+ }
+ function trace() {
+  if (running) {stopTrace();requestDraw();return;}
+  isolated=false;
+  hidden.clear();
+  $('explode').value=0;
+  $('clip').checked=false;
+  selected=null;
+  travel=0; previous=0; running=true;
+  $('play').setAttribute('aria-pressed','true');
+  $('play').textContent='Stop food trace';
+  refresh();
+  reset();
+ }
+ function selectAt(x,y) {
+  if (current!=='anatomy') return;
+  const rect=canvas.getBoundingClientRect();
+  raycaster.setFromCamera(new T.Vector2((x-rect.left)*2/width-1,1-(y-rect.top)*2/height),camera);
+  const clipOn=$('clip').checked;
+  const hit=raycaster.intersectObjects(forPick.filter(o=>o.parent.visible),false).find(h=>!clipOn || cut.distanceToPoint(h.point)>=-1e-5);
+  if (hit) pick(hit.object.userData.organ);
+ }
+ function zoom(factor) {distance=clamp(distance*factor,1.2,57);requestDraw();}
+ canvas.addEventListener('wheel',event=>{
+  event.preventDefault();
+  zoom(Math.exp(clamp(event.deltaY*(event.deltaMode===1 ? .03 : .0014),-.48,.48)));
+ },{passive:false});
+ canvas.addEventListener('pointerdown',event=>{
+  if (event.button!==0) return;
+  const point=new T.Vector2(event.clientX,event.clientY);
+  if (!pointerMap.size) {tapStart=point.clone();moved=false;}
+  else moved=true;
+  pointerMap.set(event.pointerId,point);
+  canvas.setPointerCapture(event.pointerId);
+ });
+ canvas.addEventListener('pointermove',event=>{
+  const point=pointerMap.get(event.pointerId);
+  if (!point) return;
+  const next=new T.Vector2(event.clientX,event.clientY);
+  if (pointerMap.size===1) {
+   if (!moved && next.distanceTo(tapStart)<5) return;
+   moved=true;
+   yaw-=(next.x-point.x)*.009;
+   pitch=clamp(pitch+(next.y-point.y)*.009,-1.48,1.48);
+   requestDraw();
+  } else if (pointerMap.size===2) {
+   const other=[...pointerMap.entries()].find(([id])=>id!==event.pointerId)[1];
+   zoom(point.distanceTo(other)/Math.max(8,next.distanceTo(other)));
+  }
+  pointerMap.set(event.pointerId,next);
+ });
+ function endPointer(event) {
+  if (!pointerMap.has(event.pointerId)) return;
+  pointerMap.delete(event.pointerId);
+  if (!pointerMap.size && !moved && event.type==='pointerup') selectAt(event.clientX,event.clientY);
+ }
+ for (const name of ['pointerup','pointercancel','lostpointercapture']) canvas.addEventListener(name,endPointer);
+ canvas.addEventListener('webglcontextlost',event=>{
+  event.preventDefault();
+  $('notice').textContent='The 3D viewer lost its graphics context. Restore it by reloading the page, or continue with the image tabs.';
+  $('notice').hidden=false;
+ });
+ canvas.addEventListener('webglcontextrestored',()=>{ $('notice').hidden=true; size();requestDraw(); });
+ $('notice').hidden=true;
+ $('reset').disabled=false;
+ $('play').disabled=false;
+ size();
+ update();
+ reset();
+ return {refresh:update,reset,alignPlane,trace,tabChanged(){
+  previous=0;
+  if (current==='layers' || current==='anatomy') {size();update();reset();}
+ }};
+}
+function bootViewer() {
+ const urls=[
+  'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js',
+  'https://unpkg.com/three@0.160.0/build/three.min.js'
+ ];
+ const fail=() => {
+  $('notice').textContent='3D is unavailable on this device. You can still use the structure guide, histology and CT tabs, and quizzes.';
+ };
+ function load(index) {
+  if (index>=urls.length) {fail();return;}
+  const script=document.createElement('script');
+  script.src=urls[index];
+  script.onload=()=>{
+   if (!window.THREE) {load(index+1);return;}
+   try {engine=start3D(window.THREE);} catch (error) { console.error(error); fail(); }
+  };
+  script.onerror=()=>load(index+1);
+  document.head.append(script);
+ }
+ load(0);
+}
+bootViewer();
+</script>
+</body>
+</html>
